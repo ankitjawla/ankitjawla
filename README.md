@@ -26,11 +26,11 @@ In my personal time — weekends and outside work hours — I build **GenAI + ag
 <!-- WEEKLY-EXPLORE:START -->
 ### 🔬 Currently Exploring
 
-**[Redis Vector Search Database](https://redis.io/blog/vector-search-database-news-2026-guide/)** — The fastest vector database for RAG and agent memory applications.
+**[Amazon Textract Insights](https://aws.amazon.com/blogs/machine-learning/announcing-amazon-textract-insights-verifiable-generative-ai-for-documents/)** — Generative AI for document processing and insights.
 
-> As a Regulatory Reporting Consultant, I see immense potential in Redis' latest vector search database for enhancing regulatory intelligence applications. Its speed and reliability, especially with a benchmark of 1 billion vectors and 99.999% uptime, can significantly improve the efficiency of RAG pipelines and multi-agent systems in processing and retrieving compliance-related documents. This is crucial for timely and accurate reporting in the fast-paced FinTech landscape.
+> Amazon Textract Insights is a game changer for regulatory reporting in FinTech. By allowing users to describe fields in natural language and process documents seamlessly, it can significantly streamline the extraction of critical regulatory data. This capability enhances compliance efforts by ensuring that reports are accurate and timely, which is essential in a heavily regulated environment.
 
-**Status:** 🔵 Exploring &nbsp;|&nbsp; **Week:** `W48 · Nov 2026`
+**Status:** 🔵 Exploring &nbsp;|&nbsp; **Week:** `W49 · Nov 2026`
 
 <!-- WEEKLY-EXPLORE:END -->
 
