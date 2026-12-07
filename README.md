@@ -26,11 +26,11 @@ In my personal time — weekends and outside work hours — I build **GenAI + ag
 <!-- WEEKLY-EXPLORE:START -->
 ### 🔬 Currently Exploring
 
-**[Amazon Textract Insights](https://aws.amazon.com/blogs/machine-learning/announcing-amazon-textract-insights-verifiable-generative-ai-for-documents/)** — Generative AI for document processing and insights.
+**[LangChain](https://langchain.readthedocs.io/en/latest/)** — Framework for building applications with LLMs and agents.
 
-> Amazon Textract Insights is a game changer for regulatory reporting in FinTech. By allowing users to describe fields in natural language and process documents seamlessly, it can significantly streamline the extraction of critical regulatory data. This capability enhances compliance efforts by ensuring that reports are accurate and timely, which is essential in a heavily regulated environment.
+> LangChain's recent enhancements in RAG pipelines are particularly relevant for regulatory reporting. By enabling seamless integration of LLMs with document intelligence, it allows for more accurate extraction and analysis of regulatory documents, which is crucial in the fast-evolving FinTech landscape. This can significantly improve compliance processes and reduce the risk of regulatory breaches.
 
-**Status:** 🔵 Exploring &nbsp;|&nbsp; **Week:** `W49 · Nov 2026`
+**Status:** 🔵 Exploring &nbsp;|&nbsp; **Week:** `W50 · Dec 2026`
 
 <!-- WEEKLY-EXPLORE:END -->
 
