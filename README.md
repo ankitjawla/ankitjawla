@@ -26,11 +26,11 @@ In my personal time — weekends and outside work hours — I build **GenAI + ag
 <!-- WEEKLY-EXPLORE:START -->
 ### 🔬 Currently Exploring
 
-**[LangChain](https://langchain.readthedocs.io/en/latest/)** — Framework for building applications with LLMs and agents.
+**[PraisonAI](https://github.com/MervinPraison/PraisonAI)** — An offline agent framework for regulated teams.
 
-> LangChain's recent enhancements in RAG pipelines are particularly relevant for regulatory reporting. By enabling seamless integration of LLMs with document intelligence, it allows for more accurate extraction and analysis of regulatory documents, which is crucial in the fast-evolving FinTech landscape. This can significantly improve compliance processes and reduce the risk of regulatory breaches.
+> PraisonAI's ability to run fully offline is crucial for regulatory compliance, especially in the financial sector where data privacy and security are paramount. By enabling multi-agent teams to operate without internet access, we can ensure sensitive information remains protected while still leveraging advanced AI capabilities for regulatory reporting and compliance tasks.
 
-**Status:** 🔵 Exploring &nbsp;|&nbsp; **Week:** `W50 · Dec 2026`
+**Status:** 🔵 Exploring &nbsp;|&nbsp; **Week:** `W51 · Dec 2026`
 
 <!-- WEEKLY-EXPLORE:END -->
 
