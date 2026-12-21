@@ -26,11 +26,11 @@ In my personal time — weekends and outside work hours — I build **GenAI + ag
 <!-- WEEKLY-EXPLORE:START -->
 ### 🔬 Currently Exploring
 
-**[PraisonAI](https://github.com/MervinPraison/PraisonAI)** — An offline agent framework for regulated teams.
+**[Amazon Textract Insights](https://aws.amazon.com/blogs/machine-learning/announcing-amazon-textract-insights-verifiable-generative-ai-for-documents/)** — Generative AI for document processing and insights extraction.
 
-> PraisonAI's ability to run fully offline is crucial for regulatory compliance, especially in the financial sector where data privacy and security are paramount. By enabling multi-agent teams to operate without internet access, we can ensure sensitive information remains protected while still leveraging advanced AI capabilities for regulatory reporting and compliance tasks.
+> Amazon Textract Insights is a game-changer for regulatory reporting in the financial sector. By enabling users to describe document fields in natural language, it streamlines the extraction of critical data from complex documents, enhancing compliance and reducing manual effort. This capability is vital for RegTech applications where accuracy and efficiency in document handling are paramount.
 
-**Status:** 🔵 Exploring &nbsp;|&nbsp; **Week:** `W51 · Dec 2026`
+**Status:** 🔵 Exploring &nbsp;|&nbsp; **Week:** `W52 · Dec 2026`
 
 <!-- WEEKLY-EXPLORE:END -->
 
